@@ -21,6 +21,6 @@ Klik inti untuk menghasilkan Stardust dan beli upgrade di panel kanan. Pilih hin
 
 ## Menjalankan secara lokal
 
-Buka `index.html` di browser modern yang mendukung WebGL. Koneksi internet diperlukan untuk memuat Three.js dari CDN. Efek suara dihasilkan dengan Web Audio API setelah interaksi pengguna.
+Buka `index.html` langsung di browser modern. Game berjalan sepenuhnya offline tanpa CDN, dependensi JavaScript, atau proses build. Rendering memakai Canvas 2D bawaan browser; efek suara dihasilkan dengan Web Audio API setelah interaksi pengguna.
 
-Game ini adalah satu file HTML mandiri; tidak memerlukan proses build atau aset gambar dan suara eksternal.
+Game ini adalah satu file HTML mandiri tanpa aset gambar atau suara eksternal.

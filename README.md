@@ -4,6 +4,8 @@ Game idle clicker bertema luar angkasa: panen Stardust dari inti bintang, bangun
 
 **[Mainkan di GitHub Pages](https://ikyletwar.github.io/dyson-sphere-core/)**
 
+![Tampilan game Dyson Sphere Core 3D](screenshot.png)
+
 ## Fitur
 
 - Inti bintang 3D, partikel, drone yang mengorbit, cincin surya, dan laser penambangan.
